@@ -34,10 +34,13 @@
       <a href="{{ link.page }}" target="_blank">[Project]</a>
       {% endif %}
       {% if link.pdf %}
-      <a href="{{ link.pdf }}" target="_blank">[Paper]</a>
+      <a href="{{ link.pdf }}" target="_blank">[{{ link.pdf_label | default: "Paper" }}]</a>
       {% endif %}
       {% if link.code %}
       <a href="{{ link.code }}" target="_blank">[Code]</a>
+      {% endif %}
+      {% if link.docs %}
+      <a href="{{ link.docs }}" target="_blank">[Docs]</a>
       {% endif %}
       {% if link.hf_paper %}
       <a href="{{ link.hf_paper }}" target="_blank">[HF Daily Paper]</a>

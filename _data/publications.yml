@@ -1,6 +1,17 @@
 main:
+  - title: "Recurva: Explicit Recursive Self-Improvement via Nested Loops"
+    authors: "Yilong Xu*, Zilin Wang*, <strong>Hangyu Ran*</strong>, Shuangjie Fan*, Zhuang Yu*, Minrui Xu, Jiaqi Yuan, Haochen Tan, Zhong-Zhi Li, Chang Shu, Zihao Zhou, Xiao Liang, Shiyu Ni, Jingzhe Zhu, Shijie Zhang, Qingqing Sun, Yinhong Liu†, Zhijiang Guo†<br>(*Core contributor, †Corresponding author)"
+    conference_short: arXiv
+    conference: "Technical Report, 2026"
+    arxiv: https://arxiv.org/abs/2612.29132
+    pdf: https://arxiv.org/pdf/2612.29132
+    pdf_label: Report
+    code: https://github.com/LARK-AI-Lab/Recurva
+    page: https://lark-ai-lab.github.io/Recurva/
+    docs: https://lark-ai-lab.github.io/Recurva/docs.html
+    image: ./assets/img/recurva_teaser.png
   - title: "Video Generation Meets Agent Harness: Agentic Video Generation, Agentic World Modeling and Recursive Self-Improvement"
-    authors: "Liaoyuan Fan*, Yuhao Zheng*, Dongxing Mao*, <strong>Hangyu Ran*</strong>, Siyuan Hu*, Weijia Mao, Rui Zhao, Weijia Wu, Guian Fang, Yanzhe Chen, Zeyu Zhu, Yuxin Jiang, Yiren Song, Yuchao Gu, Junchao Yi, Qi Hu, Dan Kong, Alex Jinpeng Wang, Kevin Qinghong Lin, Mike Zheng Shou, Wei Liu (*Equal contribution)"
+    authors: "Liaoyuan Fan*, Yuhao Zheng*, Dongxing Mao*, <strong>Hangyu Ran*</strong>, Siyuan Hu*, Weijia Mao, Rui Zhao, Weijia Wu, Guian Fang, Yanzhe Chen, Zeyu Zhu, Yuxin Jiang, Yiren Song, Yuchao Gu, Junchao Yi, Qi Hu, Dan Kong, Alex Jinpeng Wang, Kevin Qinghong Lin†, Mike Zheng Shou†, Wei Liu† (*Equal contribution, †Corresponding author)"
     conference_short: arXiv
     conference: "arXiv preprint, 2026"
     arxiv: https://arxiv.org/abs/2610.40191
@@ -10,7 +21,7 @@ main:
     page: https://agentic-videogen.github.io/
     image: ./assets/img/agentic_videogen_teaser.jpg
   - title: "RULER: Instance-aware Rubric Rewards for SVG Generation"
-    authors: "<strong>Hangyu Ran*</strong>, Yuhao Zheng*, Yingying Zhang, Kevin Qinghong Lin, Han Peng (*Equal contribution)"
+    authors: "<strong>Hangyu Ran*</strong>, Yuhao Zheng*, Yingying Zhang, Kevin Qinghong Lin†, Han Peng† (*Equal contribution, †Corresponding author)"
     conference_short: EMNLP
     conference: "EMNLP 2026 Findings"
     arxiv: https://arxiv.org/abs/2609.25270
@@ -21,7 +32,7 @@ main:
     image: ./assets/img/ruler_teaser.png
     notes: "#1 HF Daily Paper"
   - title: "VCode: a Multimodal Coding Benchmark with SVG as Symbolic Visual Representation"
-    authors: "Kevin Lin*, Yuhao Zheng*, <strong>Hangyu Ran*</strong>, Dantong Zhu, Dongxing Mao, Linjie Li, Philip Torr, Alex Jinpeng Wang (*Equal contribution)"
+    authors: "Kevin Qinghong Lin*, Yuhao Zheng*, <strong>Hangyu Ran*</strong>, Dantong Zhu, Dongxing Mao, Linjie Li, Philip Torr, Alex Jinpeng Wang (*Equal contribution)"
     conference_short: CVPRW
     conference: '<a href="https://sites.google.com/stanford.edu/visual-concepts-workshops/home">CVPR 2026 Visual Concepts Workshop</a>'
     arxiv: https://arxiv.org/abs/2511.02778

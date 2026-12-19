@@ -183,6 +183,11 @@ header email {
 .experience-content p {
   margin: 0;
   color: #555f68;
+  text-wrap: balance;
+}
+
+.experience-content p a {
+  white-space: nowrap;
 }
 
 .honor-list {

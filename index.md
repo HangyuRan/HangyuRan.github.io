@@ -4,13 +4,20 @@ layout: homepage
 
 <h2 class="section-title" id="about-me">About Me</h2>
 
-I am currently a first-year MPhil student at <a href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a>, where I am fortunate to be advised by <a href="https://cartus.github.io/">Prof. Zhijiang Guo</a>. I received my B.Eng. degree in Computer Science and Technology from <a href="https://www.csu.edu.cn/">Central South University</a>, where I was fortunate to be advised by <a href="https://fingerrec.github.io/">Prof. Jinpeng Wang</a> and <a href="https://qhlin.me/">Dr. Kevin Lin</a>.
+I am currently a first-year MPhil student at <a href="https://www.hkust-gz.edu.cn/">The Hong Kong University of Science and Technology (Guangzhou)</a>, where I am fortunate to be advised by <a href="https://cartus.github.io/">Prof. Zhijiang Guo</a>. I received my B.Eng. degree in Computer Science and Technology from <a href="https://www.csu.edu.cn/">Central South University</a>, where I was fortunate to be advised by <a href="https://fingerrec.github.io/">Prof. Alex Jinpeng Wang</a> and <a href="https://qhlin.me/">Dr. Kevin Qinghong Lin</a>.
 
-My research interests include multimodal large language models, reinforcement learning and recursive self-improvement. My recent work focuses on visual code generation.
+My research interests include multimodal agents, reinforcement learning, and recursive self-improvement. Recent work focuses on recursive self-improvement and agentic visual coding.
 
 <h2 class="section-title" id="news">News</h2>
 
 <div class="simple-timeline news-timeline">
+  <div class="timeline-entry">
+    <div class="timeline-marker" aria-hidden="true"></div>
+    <div class="timeline-date">Dec. 2026</div>
+    <div class="timeline-body">
+      We released <a href="https://lark-ai-lab.github.io/Recurva/">Recurva</a>, open-source infrastructure for recursive self-improvement, along with a <a href="https://arxiv.org/abs/2612.29132">technical report</a>.
+    </div>
+  </div>
   <div class="timeline-entry">
     <div class="timeline-marker" aria-hidden="true"></div>
     <div class="timeline-date">Aug. 2026</div>
@@ -67,7 +74,7 @@ My research interests include multimodal large language models, reinforcement le
     <div class="timeline-body experience-content">
       <h3><a href="https://lark-lab-hkustgz.github.io/">LARK Lab</a></h3>
       <div class="experience-role">MPhil Student</div>
-      <p>Fortunate to be advised by <a href="https://cartus.github.io/">Prof. Zhijiang Guo</a>. Research interests include multimodal large language models, reinforcement learning, and recursive self-improvement.</p>
+      <p>Fortunately advised by <a href="https://cartus.github.io/">Prof. Zhijiang Guo</a>, with research focused on multimodal agents, reinforcement learning, and recursive self-improvement.</p>
     </div>
   </div>
 
@@ -82,7 +89,7 @@ My research interests include multimodal large language models, reinforcement le
     <div class="timeline-body experience-content">
       <h3><a href="https://www.antgroup.com/">Inclusion AI, Ant Group</a></h3>
       <div class="experience-role">Research Intern</div>
-      <p>Focus on multimodal generation and reasoning, and participate in visual code generation research.</p>
+      <p>Fortunately mentored by <a href="https://hanpeng.me/">Dr. Han Peng</a>, with a focus on rubric-based reinforcement learning for open-ended visual code generation.</p>
     </div>
   </div>
 
@@ -97,7 +104,7 @@ My research interests include multimodal large language models, reinforcement le
     <div class="timeline-body experience-content">
       <h3><a href="https://csu-jpg.github.io/">CSU-JPG Lab</a>, <a href="https://www.csu.edu.cn/">Central South University</a></h3>
       <div class="experience-role">Undergraduate Research Assistant</div>
-      <p>Advised by <a href="https://fingerrec.github.io/">Prof. Jinpeng Wang</a> and <a href="https://qhlin.me/">Dr. Kevin Lin</a>.</p>
+      <p>Fortunately advised by <a href="https://fingerrec.github.io/">Prof. Alex Jinpeng Wang</a> and <a href="https://qhlin.me/">Dr. Kevin Qinghong Lin</a>, with research focused on multimodal reasoning and visual code generation.</p>
     </div>
   </div>
 
